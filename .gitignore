@@ -1,0 +1,10 @@
+.env
+data/stats.json
+data/performance.json
+data/style_feedback.json
+학습/회고/발행본/
+이미지/원본/
+scripts/.venv/
+__pycache__/
+*.pyc
+*.mp4

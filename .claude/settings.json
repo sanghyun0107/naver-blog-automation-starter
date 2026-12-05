@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python scripts/*)",
+      "Bash(python scripts/post_lint.py:*)",
+      "Bash(python scripts/goldkw.py:*)",
+      "Bash(python scripts/kwtool.py:*)",
+      "Bash(python scripts/season_scan.py:*)",
+      "Bash(python scripts/links_add.py:*)",
+      "Bash(python scripts/capture_logno.py:*)",
+      "Bash(python scripts/humanize_diff.py:*)",
+      "Bash(python scripts/weekly_brief.py:*)",
+      "Bash(python scripts/notify.py:*)",
+      "Bash(python scripts/voice_to_text.py:*)",
+      "Read(./rules/**)",
+      "Read(./vault/**)",
+      "Read(./학습/**)",
+      "Read(./data/**)",
+      "Read(./scripts/**)"
+    ],
+    "deny": [
+      "Read(./이미지/원본/**)",
+      "Read(./이미지/받은사진/**)",
+      "Read(./.env)"
+    ]
+  }
+}
